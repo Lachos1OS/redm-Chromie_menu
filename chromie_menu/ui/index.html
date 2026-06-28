@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Chromie Menu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div id="menu-overlay" class="hidden">
+
+    <!-- Decorative corner pieces -->
+    <div id="menu-panel">
+        <div class="corner tl"></div>
+        <div class="corner tr"></div>
+        <div class="corner bl"></div>
+        <div class="corner br"></div>
+
+        <!-- Header -->
+        <div class="menu-header">
+            <div class="header-icon" id="header-icon" style="display:none">
+                <i id="header-icon-el"></i>
+            </div>
+            <div class="header-text">
+                <div class="header-title" id="menu-title">Menu</div>
+                <div class="header-subtitle" id="menu-subtitle" style="display:none"></div>
+            </div>
+            <button class="close-btn" id="close-btn" onclick="closeMenu()">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+
+        <!-- Ornamental divider -->
+        <div class="ornament-divider">
+            <div class="ornament-line"></div>
+            <div class="ornament-diamond">✦</div>
+            <div class="ornament-line"></div>
+        </div>
+
+        <!-- Search bar -->
+        <div class="search-wrap hidden" id="search-wrap">
+            <i class="fas fa-search search-icon"></i>
+            <input type="text" id="search-input" class="search-input" placeholder="Search..."/>
+        </div>
+
+        <!-- Page info -->
+        <div class="page-info" id="page-info" style="display:none">
+            <span id="page-label">Page 1 of 1</span>
+        </div>
+
+        <!-- Options list -->
+        <div class="options-list" id="options-list"></div>
+
+        <!-- Pagination -->
+        <div class="pagination hidden" id="pagination">
+            <button class="page-btn" id="prev-btn" onclick="prevPage()">
+                <i class="fas fa-chevron-left"></i> Prev
+            </button>
+            <span class="page-num" id="page-num">1 / 1</span>
+            <button class="page-btn" id="next-btn" onclick="nextPage()">
+                Next <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+
+        <!-- Footer hint -->
+        <div class="menu-footer">
+            <span class="footer-hint"><i class="fas fa-keyboard"></i> ESC to close</span>
+        </div>
+    </div>
+</div>
+
+<!-- Notification container -->
+<div id="notify-container"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
